@@ -4,8 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#102f35" />
-  <meta name="description" content="تدرّب على مقابلة حارس أمن غير مسلح في منشآت دبلوماسية، خطوة بخطوة." />
-  <title>Embassy Security Interview Studio</title>
+  <meta name="application-name" content="Embassy Security Studio" />
+  <meta name="description" content="Embassy Security Studio — تدرب على مقابلة حارس أمن غير مسلح في منشآت دبلوماسية." />
+  <title>Embassy Security Studio</title>
   <link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png" />
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="stylesheet" href="./src/styles.css" />
@@ -13,9 +14,9 @@
 <body>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar" aria-label="التنقل بين وحدات التدريب">
-      <a class="brand" href="#home" aria-label="Embassy Security Interview Studio">
+      <a class="brand" href="#home" aria-label="Embassy Security Studio">
         <img src="./icon-192.png" width="44" height="44" alt="" />
-        <span class="brand-copy" dir="ltr"><strong>Interview</strong><small>Security Studio</small></span>
+        <span class="brand-copy" dir="ltr"><strong>Embassy</strong><small>Security Studio</small></span>
       </a>
       <div class="sidebar-caption">وحدات التدريب</div>
       <nav class="module-nav" id="moduleNav"></nav>
@@ -88,11 +89,12 @@
       <div class="sound-panel-title"><div><i class="sound-live-dot"></i><strong>التحكم في الصوت</strong></div><div class="sound-actions"><button class="mini-icon-button" id="pauseResume" type="button" aria-label="إيقاف مؤقت أو استئناف المقطع">Ⅱ</button><button class="mini-icon-button" id="stopAll" type="button" aria-label="إيقاف كل الأصوات">■</button></div></div>
       <div class="voice-row"><span class="voice-avatar female-avatar">Q</span><div class="voice-meta"><strong>صوت الأسئلة</strong><small>امرأة · English (India)</small></div><button class="preview-voice" data-preview="question" type="button">معاينة</button></div>
       <div class="voice-row"><span class="voice-avatar male-avatar">A</span><div class="voice-meta"><strong>صوت الإجابات</strong><small>رجل · English (India)</small></div><button class="preview-voice" data-preview="answer" type="button">معاينة</button></div>
+      <label class="voice-mode-row" for="interviewVoiceMode"><span><strong>خيار لهجة الولايات المتحدة</strong><small id="usVoiceStatus">اختياري · يعتمد على صوت en-US المثبّت في جهازك</small></span><select id="interviewVoiceMode"><option value="recorded">التسجيلات الأصلية · الهند</option><option value="us">صوت الجهاز · US English</option></select></label>
       <div class="slider-row"><label for="speechVolume">مستوى صوت المتحدثين</label><span id="speechVolumeLabel">85%</span><input id="speechVolume" type="range" min="0" max="100" value="85" /></div>
       <div class="slider-row"><label for="speechRate">سرعة النطق</label><span id="speechRateLabel">عادي · 1.0×</span><input id="speechRate" type="range" min="0.65" max="1.35" step="0.05" value="1" /></div>
       <div class="ambient-row"><div><strong>أجواء هادئة</strong><small>خلفية صوتية خافتة اختيارية</small></div><button class="switch" id="ambientToggle" type="button" role="switch" aria-checked="false" aria-label="تشغيل الأجواء الخلفية"><span></span></button></div>
       <div class="slider-row ambient-slider"><label for="ambientVolume">مستوى الأجواء</label><span id="ambientVolumeLabel">6%</span><input id="ambientVolume" type="range" min="0" max="20" value="6" /></div>
-      <p class="voice-hint">تسجيلات المقابلة ملفات صوتية محفوظة. نطق المتصفح متاح للكلمات المفردة فقط، وليس بديلًا عن تسجيل السؤال أو الإجابة.</p>
+      <p class="voice-hint">التسجيلات الأصلية محفوظة وتعمل دون اتصال. خيار US اختياري يستخدم صوتًا محليًا بالجهاز إن توفر؛ لا يستبدل الملفات المسجلة ولا يرسل النص إلى خادم.</p>
     </div>
   </aside>
 
@@ -107,6 +109,7 @@
   </div>
 
   <script src="./src/content.js" defer></script>
+  <script src="./src/explanations.js" defer></script>
   <script src="./src/dictionary.js" defer></script>
   <script src="./src/app.js" defer></script>
 </body>

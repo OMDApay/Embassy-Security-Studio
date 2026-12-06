@@ -1,33 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
-<title id="title">Unarmed diplomatic security officer at an embassy entrance</title><desc id="desc">Illustrated professional security officer standing watch at a formal diplomatic building entrance.</desc>
+<title id="title">Embassy Security Studio</title><desc id="desc">Professional unarmed security guard at a modern diplomatic facility visitor screening entrance.</desc>
 <defs>
- <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#244c50"/><stop offset="1" stop-color="#102f35"/></linearGradient>
- <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#73908a"/><stop offset="1" stop-color="#27464a"/></linearGradient>
- <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#e2d8bd"/><stop offset="1" stop-color="#a9a18d"/></linearGradient>
- <linearGradient id="uniform" x2="0" y2="1"><stop stop-color="#294c50"/><stop offset="1" stop-color="#112f35"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#e8ce91" stop-opacity=".38"/><stop offset="1" stop-color="#e8ce91" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#153c41"/><stop offset="1" stop-color="#0c292f"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#668f89"/><stop offset="1" stop-color="#294e52"/></linearGradient>
+ <linearGradient id="ivory" x2="0" y2="1"><stop stop-color="#eee7d5"/><stop offset="1" stop-color="#c8bea5"/></linearGradient>
+ <linearGradient id="coat" x2="0" y2="1"><stop stop-color="#31565a"/><stop offset="1" stop-color="#17393e"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#dfc98e" stop-opacity=".29"/><stop offset="1" stop-color="#dfc98e" stop-opacity="0"/></radialGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="16"/></filter>
 </defs>
-<rect width="1200" height="675" fill="url(#sky)"/><circle cx="879" cy="191" r="270" fill="url(#glow)"/>
-<path d="M480 675V186L838 82l362 102v491Z" fill="#17393e"/>
-<path d="M514 226 840 132l326 93v450H514Z" fill="url(#stone)" opacity=".93"/>
-<path d="m492 219 348-112 351 101v34L840 145 492 253Z" fill="#d3c8ab"/>
-<path d="M556 263h569v412H556Z" fill="#243f43"/>
-<path d="M580 285h516v361H580Z" fill="url(#glass)"/>
-<path d="M752 285v361m173-361v361M580 443h516" stroke="#c8c4b1" stroke-width="10" opacity=".8"/>
-<path d="M777 500h112v146H777Z" fill="#142f34"/><path d="M798 520h70v126h-70" fill="url(#glass)"/>
-<path d="M590 312h143v113H590Zm334 0h150v113H924Z" fill="#b9c0ae" opacity=".16"/>
-<path d="M0 583h1200v92H0Z" fill="#102b30"/><path d="M0 605h1200" stroke="#8e9b82" stroke-width="3" opacity=".3"/>
-<!-- unarmed officer silhouette -->
-<ellipse cx="335" cy="620" rx="111" ry="20" fill="#071d21" opacity=".48"/>
-<path d="M303 311c2-32 19-55 42-55s40 23 42 55l-3 17h-79Z" fill="#17343a"/>
-<path d="M310 290q35-33 71 0l-6 14h-59Z" fill="#d1b778"/><path d="M317 312q28 11 56 0l-2 30q-25 19-50 0Z" fill="#a8795b"/>
-<path d="M285 354q61-37 122 0l30 133-22 86H278l-22-86Z" fill="url(#uniform)" stroke="#59756e" stroke-width="4"/>
-<path d="M285 354 255 376l-44 121q-6 19 13 26t26-12l49-100Zm122 0 30 22 44 121q6 19-13 26t-26-12l-49-100Z" fill="#1c3d42"/>
-<path d="M290 424h110v16H290Z" fill="#d2b576" opacity=".9"/><path d="M340 362v210" stroke="#7b9385" stroke-width="4" opacity=".7"/>
-<path d="M288 567h126l-12 83h-47l-9-45-9 45h-47Z" fill="#172f34"/>
-<path d="M330 643h30l-8 20h-62q-9-11 5-17Zm31 0h30l37 4q14 7 5 16h-65Z" fill="#0c2429"/>
-<!-- small shield patch -->
-<path d="M375 385 393 391v18q-7 10-18 15-12-5-19-15v-18Z" fill="#d5c18b"/><path d="m367 402 6 6 11-13" fill="none" stroke="#24494d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M485 675V235m708 0v440" stroke="#e8d8b2" stroke-width="4" opacity=".55"/>
-<path d="M515 654h613" stroke="#d8c79d" stroke-width="5" opacity=".5"/>
+<rect width="1200" height="675" fill="url(#bg)"/><ellipse cx="845" cy="193" rx="350" ry="250" fill="url(#light)"/>
+<!-- modern diplomatic entrance -->
+<path d="M515 675V191L855 83l345 100v492Z" fill="#16383d"/>
+<path d="m530 210 325-101 329 94v55l-329-92-325 101Z" fill="url(#ivory)"/>
+<path d="M562 251h568v424H562Z" fill="#203f43"/>
+<path d="M585 275h516v374H585Z" fill="url(#glass)"/>
+<path d="M742 275v374m180-374v374M585 423h516" stroke="#e8e0ca" stroke-width="9" opacity=".74"/>
+<path d="M778 492h94v157h-94Z" fill="#142f34"/><path d="M794 510h62v139h-62" fill="#52746f"/>
+<path d="M606 297h118v108H606Zm329 0h143v108H935Z" fill="#edf0df" opacity=".16"/>
+<!-- screening desk and walk-through access-control lane -->
+<path d="M702 493h343l33 22v108H680v-99Z" fill="#d8cdaF"/><path d="M680 523h398v94H680Z" fill="#b9ae96"/>
+<path d="M701 536h355v18H701Z" fill="#f1ead8"/><path d="M733 557h150v46H733Z" fill="#31585b"/>
+<rect x="910" y="535" width="92" height="65" rx="4" fill="#26494d"/><rect x="920" y="544" width="72" height="43" fill="#71958d"/>
+<path d="M1046 611v-81m-15 1h31m-56 79h79" stroke="#d7c18a" stroke-width="7" stroke-linecap="round"/>
+<path d="M1078 564h49v12h-49m0 17h33v12h-33" fill="#244a4f"/>
+<circle cx="1096" cy="540" r="5" fill="#d8bf83"/><circle cx="1096" cy="593" r="5" fill="#d8bf83"/>
+<!-- soft floor and architectural guides -->
+<path d="M0 595h1200v80H0Z" fill="#0b272d"/><path d="M470 675 630 607h500l140 68Z" fill="#d7c18a" opacity=".08"/>
+<path d="M504 656h596" stroke="#dfcc9c" stroke-width="3" opacity=".48"/>
+<!-- unarmed guard, front three-quarter view: turned slightly toward visitor -->
+<ellipse cx="339" cy="621" rx="130" ry="23" fill="#061b1f" opacity=".55"/>
+<!-- neck -->
+<path d="M312 326h62v48h-62Z" fill="#a97f65"/>
+<!-- head three-quarter silhouette -->
+<path d="M293 248q11-42 57-42 47 1 65 38l-4 51q-5 37-42 54l-24 2q-38-19-49-52l-8-38Z" fill="#b98f73"/>
+<path d="M290 255q3-66 64-70 57 1 69 58l-12 2-13-22-68 3-22 28Z" fill="#172f34"/>
+<path d="M302 232q35-40 98-9l9 19q-61-21-114 10Z" fill="#d0b778"/>
+<path d="M367 284q11-7 20 0" fill="none" stroke="#4f3a34" stroke-width="4" stroke-linecap="round"/><path d="M339 302q19 11 36 0" fill="none" stroke="#704b40" stroke-width="3" stroke-linecap="round"/>
+<!-- shoulders and tailored uniform -->
+<path d="M281 369q51-35 104-22l58 27q34 17 45 65l22 121q-100 48-232 22-41-7-67-20l30-124q9-42 40-59Z" fill="url(#coat)" stroke="#55746f" stroke-width="4"/>
+<!-- angled jacket panels -->
+<path d="m326 354 42 13-27 55-35-22Zm73 2-35 13 24 53 34-23Z" fill="#42696a"/>
+<path d="M366 369v205" stroke="#8aa39a" stroke-width="4" opacity=".68"/>
+<path d="m337 414 31 17 30-17" fill="none" stroke="#d7c18a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- visible hands, relaxed and unarmed -->
+<path d="M251 433q-17 7-24 30l-23 75q-7 19 9 25 18 4 25-16l33-72Zm198 5q20 6 29 28l29 71q7 19-9 26-17 5-25-14l-39-69Z" fill="#b68a6f"/>
+<!-- belt and trousers -->
+<path d="M279 566q101 20 212 0l5 26q-115 30-224 0Z" fill="#d0b778"/>
+<path d="M294 595q46 12 81 9l-17 61h-65l-9-15Zm82 9q39 1 81-10l17 48-18 23h-65Z" fill="#17363b"/>
+<path d="M294 652h69q8 9-1 18h-77q-8-9 9-18Zm97 0h64q19 6 12 18h-86q-5-10 10-18Z" fill="#0a2228"/>
+<!-- restrained shield patch: no seal or insignia -->
+<path d="M423 417 445 424v21q-9 13-22 18-14-5-22-18v-21Z" fill="#e0ca8f"/><path d="m412 438 9 8 14-17" fill="none" stroke="#254a4d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- visitor badge reader, separate from guard -->
+<path d="M553 464v91" stroke="#d6c38f" stroke-width="5" opacity=".7"/><rect x="538" y="450" width="31" height="48" rx="5" fill="#c9b57e"/><rect x="544" y="457" width="19" height="25" rx="2" fill="#335d5f"/>
+<path d="M0 0h1200v675H0Z" fill="none" stroke="#f0e9d6" stroke-opacity=".06" stroke-width="20"/>
 </svg>
