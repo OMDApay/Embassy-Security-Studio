@@ -1,11 +1,12 @@
-const CACHE_NAME = "embassy-security-studio-v3";
+const CACHE_NAME = "embassy-security-studio-v4";
 const CORE_FILES = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./manus-routes.json",
-  "./hero-image.svg",
-  "./security-icon.svg",
+  "./hero-image.png",
+  "./icon-192.png",
+  "./icon-512.png",
   "./src/styles.css",
   "./src/content.js",
   "./src/dictionary.js",
