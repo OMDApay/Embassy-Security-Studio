@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#102f35" />
+  <meta name="description" content="تدرّب على مقابلة حارس أمن غير مسلح في منشآت دبلوماسية، خطوة بخطوة." />
+  <title>Embassy Security Interview Studio</title>
+  <link rel="icon" type="image/svg+xml" href="./brand-mark.svg" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="التنقل بين وحدات التدريب">
+      <a class="brand" href="#home" aria-label="Embassy Security Interview Studio">
+        <img src="./brand-mark.svg" width="44" height="44" alt="" />
+        <span class="brand-copy" dir="ltr"><strong>Interview</strong><small>Security Studio</small></span>
+      </a>
+      <div class="sidebar-caption">وحدات التدريب</div>
+      <nav class="module-nav" id="moduleNav"></nav>
+      <div class="sidebar-bottom">
+        <div class="progress-card">
+          <div class="progress-top"><span>تقدّم المقابلة</span><strong id="progressLabel">0 / 30</strong></div>
+          <div class="progress-track"><span id="progressBar"></span></div>
+          <p id="progressHint">علّم السؤال بعد أن تنتهي من مراجعته.</p>
+        </div>
+        <div class="sidebar-note"><i></i> المحتوى المحلي يعمل دون اتصال بعد التحميل الأول</div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="home">
+      <header class="topbar">
+        <div class="breadcrumb"><span>استوديو التدريب</span><span class="crumb-slash">/</span><strong id="activeModuleLabel">مقابلة حارس الأمن</strong></div>
+        <div class="topbar-actions">
+          <span class="private-chip"><i></i> تدريب خاص</span>
+          <button class="install-button" id="installApp" type="button">تثبيت للتدريب دون اتصال</button>
+          <button class="icon-button mobile-menu" id="mobileMenu" type="button" aria-label="فتح قائمة الوحدات">☰</button>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <section class="hero-panel" aria-labelledby="pageTitle">
+          <div class="hero-copy">
+            <div class="eyebrow"><span></span> U.S. EMBASSY CAIRO · GUARD (UNARMED)</div>
+            <h1 id="pageTitle">تدرّب بثقة.<br /><em>احمِ باحتراف.</em></h1>
+            <p class="hero-lede">تدرّب على مقابلة الحراسة باللغة الإنجليزية: راجع السؤال، استمع إلى الإجابة، وتعلّم المفردات — مع التركيز على اليقظة والإجراءات والتواصل الآمن.</p>
+            <div class="hero-actions">
+              <button class="primary-button" id="startPractice" type="button"><span>▶</span> ابدأ أسئلة المقابلة</button>
+              <span class="hero-caption"><b>✳</b> لا تحفظ حرفيًا — افهم الفكرة وأجب بصدق.</span>
+            </div>
+            <div class="offline-note"><i></i> الأسئلة والقاموس والتسجيلات تحفظ للعمل دون اتصال بعد أول تحميل.</div>
+          </div>
+          <div class="hero-art" aria-label="مشهد مرئي مستلهم من التطبيق السابق">
+            <img src="./hero-image.webp" alt="مشهد ليلي لسيارة رسمية أمام مبنى" />
+            <div class="hero-shade"></div>
+            <div class="hero-stamp"><span>LE-3</span><small>SECURITY<br />TRAINING</small></div>
+            <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+            <div class="hero-emblem">S<span>·</span></div>
+            <div class="hero-caption-card"><i></i><span>اليقظة · الإجراءات · النزاهة</span></div>
+          </div>
+        </section>
+
+        <section class="stats-row" aria-label="ملخص المحتوى">
+          <div class="stat-item"><span class="stat-icon">30</span><div><strong>أسئلة مقابلة</strong><small>مع إجابات تدريبية</small></div></div>
+          <div class="stat-item"><span class="stat-icon">19</span><div><strong>بندًا رسميًا</strong><small>تقييم ذاتي للخبرات</small></div></div>
+          <div class="stat-item"><span class="stat-icon">EN</span><div><strong>English</strong><small>لغة المقابلة والتدريب</small></div></div>
+          <div class="stat-item"><span class="stat-icon gold">✓</span><div><strong>سلامة أولًا</strong><small>حراسة غير مسلحة</small></div></div>
+        </section>
+
+        <section class="workspace" id="workspace" aria-live="polite"></section>
+
+        <section class="closing-panel">
+          <div class="closing-symbol">✳</div>
+          <div><span class="section-kicker">تذكير مهني</span><h2>كن يقظًا.<br /><em>اتبع الإجراء.</em></h2></div>
+          <p>هذه مواد تدريبية وليست تسريبًا أو نسخة مؤكدة من مقابلة أو اختبار السفارة. استخدم أمثلة الخبرة بما يطابق خبرتك الحقيقية.</p>
+          <a class="source-link" href="https://erajobs.state.gov/dos-era/vacancy/viewVacancyQuestions.hms?_ref=dwppyxzrpt0&jnum=79231&orgId=43&returnToSearch=true" target="_blank" rel="noreferrer">معاينة الأسئلة الرسمية ↗</a>
+        </section>
+
+        <footer class="site-footer"><span>Embassy Security Interview Studio · مساحة تدريب خاصة</span><span>المحتوى محفوظ على هذا الجهاز</span></footer>
+      </div>
+    </main>
+  </div>
+
+  <aside class="sound-dock collapsed" id="soundDock" aria-label="إعدادات الصوت">
+    <button class="dock-toggle" id="dockToggle" type="button" aria-expanded="false" aria-controls="soundPanel"><span class="dock-wave"><i></i><i></i><i></i></span><span>استوديو الصوت</span><span class="dock-chevron">⌃</span></button>
+    <div class="sound-panel" id="soundPanel">
+      <div class="sound-panel-title"><div><i class="sound-live-dot"></i><strong>التحكم في الصوت</strong></div><div class="sound-actions"><button class="mini-icon-button" id="pauseResume" type="button" aria-label="إيقاف مؤقت أو استئناف المقطع">Ⅱ</button><button class="mini-icon-button" id="stopAll" type="button" aria-label="إيقاف كل الأصوات">■</button></div></div>
+      <div class="voice-row"><span class="voice-avatar female-avatar">Q</span><div class="voice-meta"><strong>صوت الأسئلة</strong><small>امرأة · English (India)</small></div><button class="preview-voice" data-preview="question" type="button">معاينة</button></div>
+      <div class="voice-row"><span class="voice-avatar male-avatar">A</span><div class="voice-meta"><strong>صوت الإجابات</strong><small>رجل · English (India)</small></div><button class="preview-voice" data-preview="answer" type="button">معاينة</button></div>
+      <div class="slider-row"><label for="speechVolume">مستوى صوت المتحدثين</label><span id="speechVolumeLabel">85%</span><input id="speechVolume" type="range" min="0" max="100" value="85" /></div>
+      <div class="slider-row"><label for="speechRate">سرعة النطق</label><span id="speechRateLabel">عادي · 1.0×</span><input id="speechRate" type="range" min="0.65" max="1.35" step="0.05" value="1" /></div>
+      <div class="ambient-row"><div><strong>أجواء هادئة</strong><small>خلفية صوتية خافتة اختيارية</small></div><button class="switch" id="ambientToggle" type="button" role="switch" aria-checked="false" aria-label="تشغيل الأجواء الخلفية"><span></span></button></div>
+      <div class="slider-row ambient-slider"><label for="ambientVolume">مستوى الأجواء</label><span id="ambientVolumeLabel">6%</span><input id="ambientVolume" type="range" min="0" max="20" value="6" /></div>
+      <p class="voice-hint">تسجيلات المقابلة ملفات صوتية محفوظة. نطق المتصفح متاح للكلمات المفردة فقط، وليس بديلًا عن تسجيل السؤال أو الإجابة.</p>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="word-popover" id="wordPopover" role="dialog" aria-label="معنى الكلمة" hidden>
+    <button class="popover-close" id="closePopover" type="button" aria-label="إغلاق">×</button>
+    <span class="popover-kicker">معنى الكلمة ونطقها</span>
+    <strong class="popover-word" id="popoverWord" dir="ltr"></strong>
+    <span class="popover-pronunciation" id="popoverPronunciation"></span>
+    <span class="popover-meaning" id="popoverMeaning"></span>
+    <button class="pronounce-word" id="pronounceWord" type="button">استمع إلى هذه الكلمة فقط <span>↗</span></button>
+  </div>
+
+  <script src="./src/content.js" defer></script>
+  <script src="./src/dictionary.js" defer></script>
+  <script src="./src/app.js" defer></script>
+</body>
+</html>
