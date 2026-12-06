@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#102f35"/>
+<circle cx="256" cy="250" r="194" fill="#174048"/>
+<path d="M256 66 410 122v119c0 101-64 164-154 210-90-46-154-109-154-210V122Z" fill="#d7c18a"/>
+<path d="M256 91 386 139v102c0 84-51 139-130 181-79-42-130-97-130-181V139Z" fill="#f6f4e9"/>
+<!-- embassy portico -->
+<path d="m256 145 94 44H162Z" fill="#23494c"/>
+<path d="M174 195h164v17H174Z" fill="#23494c"/>
+<path d="M185 217h20v104h-20zm42 0h20v104h-20zm42 0h20v104h-20zm42 0h20v104h-20z" fill="#2b6961"/>
+<path d="M164 321h184v19H164zm-15 20h214v19H149Z" fill="#23494c"/>
+<!-- simple check mark -->
+<circle cx="256" cy="385" r="38" fill="#d7c18a"/>
+<path d="m237 385 13 14 27-30" fill="none" stroke="#173d40" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Unarmed diplomatic security officer at an embassy entrance</title><desc id="desc">Illustrated professional security officer standing watch at a formal diplomatic building entrance.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#244c50"/><stop offset="1" stop-color="#102f35"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#73908a"/><stop offset="1" stop-color="#27464a"/></linearGradient>
+ <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#e2d8bd"/><stop offset="1" stop-color="#a9a18d"/></linearGradient>
+ <linearGradient id="uniform" x2="0" y2="1"><stop stop-color="#294c50"/><stop offset="1" stop-color="#112f35"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#e8ce91" stop-opacity=".38"/><stop offset="1" stop-color="#e8ce91" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/><circle cx="879" cy="191" r="270" fill="url(#glow)"/>
+<path d="M480 675V186L838 82l362 102v491Z" fill="#17393e"/>
+<path d="M514 226 840 132l326 93v450H514Z" fill="url(#stone)" opacity=".93"/>
+<path d="m492 219 348-112 351 101v34L840 145 492 253Z" fill="#d3c8ab"/>
+<path d="M556 263h569v412H556Z" fill="#243f43"/>
+<path d="M580 285h516v361H580Z" fill="url(#glass)"/>
+<path d="M752 285v361m173-361v361M580 443h516" stroke="#c8c4b1" stroke-width="10" opacity=".8"/>
+<path d="M777 500h112v146H777Z" fill="#142f34"/><path d="M798 520h70v126h-70" fill="url(#glass)"/>
+<path d="M590 312h143v113H590Zm334 0h150v113H924Z" fill="#b9c0ae" opacity=".16"/>
+<path d="M0 583h1200v92H0Z" fill="#102b30"/><path d="M0 605h1200" stroke="#8e9b82" stroke-width="3" opacity=".3"/>
+<!-- unarmed officer silhouette -->
+<ellipse cx="335" cy="620" rx="111" ry="20" fill="#071d21" opacity=".48"/>
+<path d="M303 311c2-32 19-55 42-55s40 23 42 55l-3 17h-79Z" fill="#17343a"/>
+<path d="M310 290q35-33 71 0l-6 14h-59Z" fill="#d1b778"/><path d="M317 312q28 11 56 0l-2 30q-25 19-50 0Z" fill="#a8795b"/>
+<path d="M285 354q61-37 122 0l30 133-22 86H278l-22-86Z" fill="url(#uniform)" stroke="#59756e" stroke-width="4"/>
+<path d="M285 354 255 376l-44 121q-6 19 13 26t26-12l49-100Zm122 0 30 22 44 121q6 19-13 26t-26-12l-49-100Z" fill="#1c3d42"/>
+<path d="M290 424h110v16H290Z" fill="#d2b576" opacity=".9"/><path d="M340 362v210" stroke="#7b9385" stroke-width="4" opacity=".7"/>
+<path d="M288 567h126l-12 83h-47l-9-45-9 45h-47Z" fill="#172f34"/>
+<path d="M330 643h30l-8 20h-62q-9-11 5-17Zm31 0h30l37 4q14 7 5 16h-65Z" fill="#0c2429"/>
+<!-- small shield patch -->
+<path d="M375 385 393 391v18q-7 10-18 15-12-5-19-15v-18Z" fill="#d5c18b"/><path d="m367 402 6 6 11-13" fill="none" stroke="#24494d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M485 675V235m708 0v440" stroke="#e8d8b2" stroke-width="4" opacity=".55"/>
+<path d="M515 654h613" stroke="#d8c79d" stroke-width="5" opacity=".5"/>
+</svg>
